@@ -128,5 +128,8 @@ to DOM concentration is 0.205 compared to 0.102 in agricultural watersheds."
 
 ##---------------- part d--------------------------------------------------####
 
-"My parameter estimates for slope are very close to the slopes used to simulate
-the data: "
+"My parameter estimates for slope are very close to the slopes Samantha used to simulate
+the data: the actual slope used to simulate data for urban watersheds was 0.20 and
+I got 0.205. The actual slope for agricultural was 0.12 and I got 0.102. These values
+changed a bit when fitted due to the standard deviation. 
+My values matched perfectly with the fitted model."
